@@ -1,9 +1,9 @@
-# Copyright 1999-2020 Gentoo Authors
+# Copyright 1999-2026 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
 
 # based on ebuilds from funtoo and flow overlay
 
-EAPI=7
+EAPI=8
 
 inherit rpm udev
 
@@ -12,13 +12,14 @@ MY_PN=brscan4
 
 DESCRIPTION="Brother scanner tool version 4"
 HOMEPAGE="http://support.brother.com/g/s/id/linux/en/index.html"
-SRC_URI="amd64? ( http://download.brother.com/welcome/dlf105203/${MY_PN}-${PV}-${BUILD}.x86_64.rpm )
-	x86? (	https://download.brother.com/welcome/dlf104035/brscan5-1.2.6-0.i386.rpm )
-	http://download.brother.com/welcome/dlf105203/brother-udev-rule-type1-1.0.2-0.noarch.rpm"
+SRC_URI="
+	amd64? ( https://download.brother.com/welcome/dlf105203/${MY_PN}-${PV}-${BUILD}.x86_64.rpm )
+	https://download.brother.com/welcome/dlf103900/brother-udev-rule-type1-1.0.2-0.noarch.rpm
+"
 LICENSE="GPL-2 brother-eula no-source-code"
 SLOT="0"
 
-KEYWORDS="~amd64 ~x86"
+KEYWORDS="~amd64"
 RESTRICT="mirror strip"
 IUSE="usb avahi"
 
@@ -27,14 +28,21 @@ RDEPEND="
 	media-gfx/sane-backends[usb?]
 	virtual/libusb:0
 
-	avahi? ( net-dns/avahi
-		sys-auth/nss-mdns )
+	avahi? (
+		net-dns/avahi
+		sys-auth/nss-mdns
+	)
 "
 DEPEND=""
+BDEPEND="app-arch/rpm2targz"
 
 PATCHES=( "${FILESDIR}/${PN}-fix-udev-rules.patch" )
 
 S="${WORKDIR}"
+
+src_unpack() {
+	rpm_unpack ${A}
+}
 
 src_install() {
 	local brscan4dir="opt/brother/scanner/brscan4"
