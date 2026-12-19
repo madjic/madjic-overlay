@@ -1,0 +1,3 @@
+# Extra arguments passed to kubesolo.
+# Configuration is normally managed via /etc/kubesolo/config.yaml.
+#KUBESOLO_ARGS=""

@@ -1,0 +1,20 @@
+#!/sbin/openrc-run
+# Copyright 2026 Gentoo Authors
+# Distributed under the terms of the GNU General Public License v2
+
+description="KubeSolo single-node Kubernetes"
+command="/usr/bin/kubesolo"
+command_args="${KUBESOLO_ARGS}"
+command_background=true
+pidfile="/run/${RC_SVCNAME}.pid"
+output_log="/var/log/kubesolo.log"
+error_log="/var/log/kubesolo.log"
+
+depend() {
+	need net
+	after firewall
+}
+
+start_pre() {
+	checkpath -f -m 0644 -o root:root "${output_log}"
+}

@@ -1,0 +1,18 @@
+[Unit]
+Description=KubeSolo single-node Kubernetes
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/bin/kubesolo
+Restart=always
+RestartSec=3
+# KubeSolo shims run in this unit's cgroup but manage containers in kubepods.slice.
+# Killing the whole control group on stop prevents reattach on the next start.
+KillMode=process
+Delegate=yes
+OOMScoreAdjust=-500
+LimitNOFILE=65535
+
+[Install]
+WantedBy=multi-user.target
