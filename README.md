@@ -1,2 +1,51 @@
 # madjic-overlay
-Gentoo Portage overlay
+
+Personal Gentoo Portage overlay.
+
+## Repository
+
+- Primary repository: https://git.dilg.dev/madjic/gentoo-overlay.git
+- GitHub mirror: https://github.com/madjic/madjic-overlay
+
+The GitHub repository is only a mirror. Development and the canonical Git history live on the primary repository.
+
+## Contents
+
+This overlay currently contains a small set of packages and Portage sets.
+
+### Packages
+
+- `app-misc/usb2lin06-HID-in-linux-for-LINAK-Desk-Control-Cable` - userspace tools for controlling a LINAK desk via a USB2LIN06 HID cable
+- `dev-util/opencode-bin` - prebuilt binary package for OpenCode
+- `media-gfx/brother-scan4-bin` - Brother `brscan4` scanner driver (binary package)
+- `mpv-plugin/mpv-handler` - protocol handler for opening media URLs with `mpv`
+- `sys-cluster/kubesolo-bin` - prebuilt binary package for KubeSolo
+- `www-client/awrit` - terminal web browser for Kitty
+
+### Sets
+
+Custom Portage sets are available under `sets/` (for example `base`, `desktop`, `desktop-sway`, `dev`, `multimedia`, `net`, and others).
+
+## Usage
+
+Add the overlay with a Portage `repos.conf` entry, for example:
+
+```ini
+[madjic]
+location = /var/db/repos/madjic
+sync-type = git
+sync-uri = https://git.dilg.dev/madjic/gentoo-overlay.git
+auto-sync = yes
+```
+
+Then sync:
+
+```sh
+emaint sync -r madjic
+```
+
+## Notes
+
+- Ebuilds in this overlay are maintained for personal systems and may change without notice.
+- Many ebuilds in this overlay were generated with AI assistance and should be reviewed before use.
+- Binary packages (`*-bin`) install upstream-provided artifacts.
