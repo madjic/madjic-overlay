@@ -3,7 +3,7 @@
 
 EAPI=9
 
-inherit shell-completion
+inherit shell-completion systemd
 
 MY_PN=${PN%%-bin}
 
@@ -39,4 +39,6 @@ src_install() {
 	newbashcomp ${MY_PN}.bash ${MY_PN}
 	dofishcomp ${MY_PN}.fish
 	newzshcomp ${MY_PN}.zsh _${MY_PN}
+
+	systemd_douserunit "${FILESDIR}/${MY_PN}.service"
 }
