@@ -2,12 +2,13 @@
 # Distributed under the terms of the GNU General Public License v2
 
 # based on ebuilds from funtoo and flow overlay
+# AI-assisted: OpenCode Iceman Free (opencode/iceman-free)
 
 EAPI=8
 
 inherit rpm udev
 
-BUILD=1
+BUILD=2
 MY_PN=brscan4
 
 DESCRIPTION="Brother scanner tool version 4"
