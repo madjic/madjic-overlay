@@ -16,6 +16,7 @@ This overlay currently contains a small set of packages and Portage sets.
 ### Packages
 
 - `app-misc/usb2lin06-HID-in-linux-for-LINAK-Desk-Control-Cable` - userspace tools for controlling a LINAK desk via a USB2LIN06 HID cable
+- `dev-util/mistral-vibe` - minimal CLI coding agent by Mistral AI
 - `dev-util/opencode-bin` - prebuilt binary package for OpenCode
 - `media-gfx/brother-scan4-bin` - Brother `brscan4` scanner driver (binary package)
 - `mpv-plugin/mpv-handler` - protocol handler for opening media URLs with `mpv`
