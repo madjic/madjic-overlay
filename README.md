@@ -16,6 +16,21 @@ This overlay currently contains a small set of packages and Portage sets.
 ### Packages
 
 - `app-misc/usb2lin06-HID-in-linux-for-LINAK-Desk-Control-Cable` - userspace tools for controlling a LINAK desk via a USB2LIN06 HID cable
+- `dev-python/agent-client-protocol` - Python implementation of Agent Client Protocol (ACP)
+- `dev-python/eval-type-backport` - backport of `typing._eval_type`
+- `dev-python/giturlparse` - Git URL parsing module
+- `dev-python/httpx-sse` - SSE client support for HTTPX
+- `dev-python/jsonpath-python` - JSONPath implementation for Python
+- `dev-python/markdownify` - HTML to Markdown converter
+- `dev-python/mcp` - Model Context Protocol SDK
+- `dev-python/mistralai` - Python client SDK for the Mistral AI API
+- `dev-python/opentelemetry-exporter-otlp-proto-common` - OpenTelemetry OTLP protobuf encoding
+- `dev-python/opentelemetry-exporter-otlp-proto-http` - OpenTelemetry OTLP HTTP exporter
+- `dev-python/opentelemetry-proto` - OpenTelemetry protobuf definitions
+- `dev-python/sounddevice` - Python PortAudio bindings
+- `dev-python/sse-starlette` - SSE support for Starlette
+- `dev-python/textual` - TUI framework
+- `dev-python/textual-speedups` - speedups for Textual
 - `dev-util/mistral-vibe` - minimal CLI coding agent by Mistral AI
 - `dev-util/opencode-bin` - prebuilt binary package for OpenCode
 - `media-gfx/brother-scan4-bin` - Brother `brscan4` scanner driver (binary package)
