@@ -2,6 +2,7 @@
 # Distributed under the terms of the GNU General Public License v2
 
 # AI-assisted: OpenCode Iceman Free (opencode/iceman-free)
+# Helper for dev-util/mistral-vibe: provides SSE support for Starlette, required by MCP.
 
 EAPI=8
 

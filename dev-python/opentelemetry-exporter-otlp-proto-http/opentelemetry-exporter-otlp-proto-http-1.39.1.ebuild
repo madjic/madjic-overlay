@@ -2,6 +2,7 @@
 # Distributed under the terms of the GNU General Public License v2
 
 # AI-assisted: OpenCode Iceman Free (opencode/iceman-free)
+# Helper for dev-util/mistral-vibe: provides the OpenTelemetry OTLP HTTP exporter.
 
 EAPI=8
 
