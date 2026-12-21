@@ -30,6 +30,13 @@ this overlay.
 ## Commits
 
 - Do not commit or push unless explicitly requested by the user.
+- Never commit directly to `master`.
+- Create a branch named after the ebuild that was created or modified, using the
+  full package path, for example `dev-util/mistral-vibe` or `dev-python/mcp`.
+  If several ebuilds are changed, use the primary ebuild for the branch name and
+  list the other packages in the commit message or merge request.
+- Push the branch to `gitea` and create a merge request from that branch to
+  `master` after pushing.
 - Use clear commit messages.
 - When a commit was created with AI assistance, include the model in the commit
   message body or trailer, for example:
