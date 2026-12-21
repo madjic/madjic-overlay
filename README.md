@@ -25,6 +25,7 @@ This overlay currently contains a small set of packages and Portage sets.
 - `dev-python/mcp` - Model Context Protocol SDK
 - `dev-python/mistralai` - Python client SDK for the Mistral AI API
 - `dev-python/opentelemetry-exporter-otlp-proto-common` - OpenTelemetry OTLP protobuf encoding
+- `dev-python/opentelemetry-exporter-http-transport` - HTTP transport for OpenTelemetry OTLP exporters
 - `dev-python/opentelemetry-exporter-otlp-proto-http` - OpenTelemetry OTLP HTTP exporter
 - `dev-python/opentelemetry-proto` - OpenTelemetry protobuf definitions
 - `dev-python/sounddevice` - Python PortAudio bindings
