@@ -1,0 +1,22 @@
+--- a/awrit/string/CMakeLists.txt
++++ b/awrit/string/CMakeLists.txt
+@@ -14,7 +14,7 @@
+   string_utils.cc
+   )
+ 
+-source_group(string ${STRING_SRCS})
++source_group(string FILES ${STRING_SRCS})
+ add_library(string STATIC ${STRING_SRCS})
+ 
+ target_include_directories(string PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
+--- a/awrit/tty/CMakeLists.txt
++++ b/awrit/tty/CMakeLists.txt
+@@ -37,7 +37,7 @@
+   set(TTY_SRCS ${TTY_SRCS} ${TTY_POSIX_SRCS})
+ endif()
+ 
+-source_group(tty ${TTY_SRCS})
++source_group(tty FILES ${TTY_SRCS})
+ add_library(tty STATIC ${TTY_SRCS})
+ target_link_libraries(tty PRIVATE utf8_decode modp_b64 string)
+ 

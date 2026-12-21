@@ -3,6 +3,8 @@
 
 EAPI=8
 
+CMAKE_BUILD_TYPE=Release
+
 inherit cmake
 
 MY_COMMIT="46d95613ed7f2bbbd87a9d20eb8f4a51b1cd1ca0"
@@ -11,6 +13,11 @@ DESCRIPTION="A full graphical web browser for Kitty terminal"
 HOMEPAGE="https://github.com/chase/awrit"
 SRC_URI="https://github.com/chase/awrit/archive/${MY_COMMIT}.tar.gz -> ${P}.tar.gz"
 S="${WORKDIR}/${PN}-${MY_COMMIT}"
+
+PATCHES=(
+	"${FILESDIR}/${P}-cmake-source-group.patch"
+	"${FILESDIR}/${P}-destdir.patch"
+)
 
 LICENSE="BSD"
 SLOT="0"
@@ -53,16 +60,11 @@ BDEPEND="
 
 src_prepare() {
 	cmake_src_prepare
-
-	# Respect DESTDIR during install(CODE) shim generation.
-	sed -i \
-		-e 's|configure_file(\\"${CMAKE_CURRENT_SOURCE_DIR}/awrit_shim.sh\\" \\"\${CMAKE_INSTALL_PREFIX}/bin/awrit\\"|file(MAKE_DIRECTORY \\"\$ENV{DESTDIR}\${CMAKE_INSTALL_PREFIX}/bin\\")\nconfigure_file(\\"${CMAKE_CURRENT_SOURCE_DIR}/awrit_shim.sh\\" \\"\$ENV{DESTDIR}\${CMAKE_INSTALL_PREFIX}/bin/awrit\\"|' \
-		awrit/CMakeLists.txt || die
 }
 
 src_configure() {
 	local mycmakeargs=(
-		-DCMAKE_BUILD_TYPE=Release
+		-DBUILD_SHARED_LIBS=OFF
 	)
 	cmake_src_configure
 }
