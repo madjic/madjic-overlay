@@ -22,6 +22,7 @@ This overlay currently contains a small set of packages and Portage sets.
 - `app-misc/github-mcp` - GitHub's official MCP server (source build)
 - `app-misc/homeassistant-mcp` - MCP server for Home Assistant (source build)
 - `app-misc/mcp-config` - example MCP configuration for Pi
+- `app-misc/openclaw-bin` - prebuilt OpenClaw desktop application and runtime
 - `app-misc/pi-coding-agent-bin` - prebuilt Pi coding agent CLI and runtime (version 1.11.0)
 - `app-misc/usb2lin06-HID-in-linux-for-LINAK-Desk-Control-Cable` - userspace tools for controlling a LINAK desk via a USB2LIN06 HID cable
 - `dev-python/agent-client-protocol` - Python implementation of Agent Client Protocol (ACP)
