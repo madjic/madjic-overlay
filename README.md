@@ -48,7 +48,6 @@ This overlay currently contains a small set of packages and Portage sets.
 - `media-gfx/brother-scan4-bin` - Brother `brscan4` scanner driver (binary package)
 - `mpv-plugin/mpv-handler` - protocol handler for opening media URLs with `mpv`
 - `sys-cluster/kubesolo-bin` - prebuilt binary package for KubeSolo
-- `www-client/awrit` - terminal web browser for Kitty
 
 ### Sets
 
