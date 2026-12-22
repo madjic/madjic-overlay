@@ -1,0 +1,24 @@
+{
+  "$schema": "https://pi.dev/schemas/mcp.schema.json",
+  "mcpServers": {
+    "github": {
+      "command": "/usr/bin/github-mcp-server",
+      "args": ["stdio"],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "${GITHUB_PERSONAL_ACCESS_TOKEN}"
+      }
+    },
+    "gitea": {
+      "command": "/usr/bin/forgejo-mcp",
+      "args": ["stdio"],
+      "env": {
+        "FORGEJOMCP_SERVER": "https://git.dilg.dev",
+        "FORGEJOMCP_TOKEN": "${GITEA_TOKEN}"
+      }
+    },
+    "filesystem": {
+      "command": "/usr/bin/mcp-filesystem-server",
+      "args": ["~/src"]
+    }
+  }
+}

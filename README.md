@@ -17,6 +17,10 @@ This overlay currently contains a small set of packages and Portage sets.
 
 - `app-misc/ferngeist-gateway` - self-hosted ACP gateway backend (source build)
 - `app-misc/ferngeist-gateway-bin` - prebuilt Ferngeist Gateway backend
+- `app-misc/filesystem-mcp` - MCP server for filesystem access (prebuilt binary)
+- `app-misc/forgejo-mcp` - MCP server for Gitea and Forgejo (prebuilt binary)
+- `app-misc/github-mcp` - GitHub's official MCP server (source build)
+- `app-misc/mcp-config` - example MCP configuration for Pi
 - `app-misc/pi-coding-agent-bin` - prebuilt Pi coding agent CLI and runtime (version 1.11.0)
 - `app-misc/usb2lin06-HID-in-linux-for-LINAK-Desk-Control-Cable` - userspace tools for controlling a LINAK desk via a USB2LIN06 HID cable
 - `dev-python/agent-client-protocol` - Python implementation of Agent Client Protocol (ACP)
