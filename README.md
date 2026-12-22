@@ -15,6 +15,7 @@ This overlay currently contains a small set of packages and Portage sets.
 
 ### Packages
 
+- `app-misc/pi-coding-agent-bin` - prebuilt Pi coding agent CLI and runtime
 - `app-misc/usb2lin06-HID-in-linux-for-LINAK-Desk-Control-Cable` - userspace tools for controlling a LINAK desk via a USB2LIN06 HID cable
 - `dev-python/agent-client-protocol` - Python implementation of Agent Client Protocol (ACP)
 - `dev-python/eval-type-backport` - backport of `typing._eval_type`
