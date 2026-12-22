@@ -7,7 +7,7 @@ EAPI=8
 
 DESCRIPTION="Minimal, extensible AI coding agent harness"
 HOMEPAGE="https://pi.dev https://github.com/earendil-works/pi"
-SRC_URI="https://github.com/earendil-works/pi/releases/download/v${PV}/pi-linux-x64.tar.gz"
+SRC_URI="https://github.com/earendil-works/pi/releases/download/v${PV}/pi-linux-x64.tar.gz -> ${P}-linux-x64.tar.gz"
 S="${WORKDIR}/pi"
 
 LICENSE="MIT"
