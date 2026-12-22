@@ -47,6 +47,7 @@ This overlay currently contains a small set of packages and Portage sets.
 - `dev-util/opencode-bin` - prebuilt binary package for OpenCode 2.6.7
 - `media-gfx/brother-scan4-bin` - Brother `brscan4` scanner driver (binary package)
 - `mpv-plugin/mpv-handler` - protocol handler for opening media URLs with `mpv`
+- `sys-cluster/kubesolo` - self-hosted single-node Kubernetes gateway (source build)
 - `sys-cluster/kubesolo-bin` - prebuilt binary package for KubeSolo
 
 ### Sets

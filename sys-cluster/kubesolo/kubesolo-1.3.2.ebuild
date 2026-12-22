@@ -7,18 +7,14 @@ inherit go-module systemd
 
 DESCRIPTION="Ultra-lightweight single-node Kubernetes distribution"
 HOMEPAGE="https://kubesolo.io/ https://github.com/portainer/kubesolo"
-SRC_URI="
-	https://github.com/portainer/kubesolo/archive/refs/tags/v${PV}.tar.gz -> ${P}.tar.gz
-	${P}-deps.tar.xz
-"
+SRC_URI="https://github.com/portainer/kubesolo/archive/refs/tags/v${PV}.tar.gz -> ${P}.tar.gz"
 
 LICENSE="MIT"
 SLOT="0"
 KEYWORDS="~amd64 ~arm64"
 IUSE=""
 
-# deps tarball is generated locally (see comments below).
-RESTRICT="fetch mirror strip"
+RESTRICT="network-sandbox mirror strip"
 
 # Building the full embedded variant also requires containerd/crun/CNI/images
 # assets prepared by build/download-deps.sh. This ebuild builds the
@@ -27,18 +23,14 @@ RDEPEND="
 	app-containers/crun
 	net-firewall/iptables
 "
-BDEPEND=">=dev-lang/go-1.26"
+BDEPEND=">=dev-lang/go-1.26.11"
 
-QA_PREBUILT=""
-
-# Generate the Go vendor deps tarball:
-#   tar -xzf ${P}.tar.gz
-#   cd ${P}
-#   GOTOOLCHAIN=local go mod vendor
-#   tar -C . -cf - vendor | xz -T0 -9 > ${P}-deps.tar.xz
+QA_PREBUILT="usr/bin/kubesolo"
 
 src_unpack() {
 	default
+	cd "${S}" || die
+	ego mod vendor || die
 }
 
 src_prepare() {
@@ -67,10 +59,13 @@ src_compile() {
 }
 
 src_install() {
-	dobin kubesolo
-	systemd_dounit "${FILESDIR}/kubesolo.service"
-	newinitd "${FILESDIR}/kubesolo.initd" kubesolo
-	newconfd "${FILESDIR}/kubesolo.confd" kubesolo
+	dodir /usr/bin /usr/lib/systemd/system /etc/init.d /etc/conf.d
+	cp kubesolo "${D}/usr/bin/kubesolo" || die
+	chmod +x "${D}/usr/bin/kubesolo" || die
+	cp "${FILESDIR}/kubesolo.service" "${D}/usr/lib/systemd/system/kubesolo.service" || die
+	cp "${FILESDIR}/kubesolo.initd" "${D}/etc/init.d/kubesolo" || die
+	chmod +x "${D}/etc/init.d/kubesolo" || die
+	cp "${FILESDIR}/kubesolo.confd" "${D}/etc/conf.d/kubesolo" || die
 }
 
 pkg_postinst() {
