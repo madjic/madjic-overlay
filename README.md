@@ -35,7 +35,7 @@ This overlay currently contains a small set of packages and Portage sets.
 - `dev-python/sse-starlette` - SSE support for Starlette
 - `dev-python/textual` - TUI framework
 - `dev-python/textual-speedups` - speedups for Textual
-- `dev-util/mistral-vibe` - minimal CLI coding agent by Mistral AI
+- `dev-util/mistral-vibe` - minimal CLI coding agent by Mistral AI (source and prebuilt binary releases)
 - `dev-util/opencode-bin` - prebuilt binary package for OpenCode
 - `media-gfx/brother-scan4-bin` - Brother `brscan4` scanner driver (binary package)
 - `mpv-plugin/mpv-handler` - protocol handler for opening media URLs with `mpv`
