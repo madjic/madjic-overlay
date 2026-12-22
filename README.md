@@ -17,7 +17,7 @@ This overlay currently contains a small set of packages and Portage sets.
 
 - `app-misc/ferngeist-gateway` - self-hosted ACP gateway backend (source build)
 - `app-misc/ferngeist-gateway-bin` - prebuilt Ferngeist Gateway backend
-- `app-misc/pi-coding-agent-bin` - prebuilt Pi coding agent CLI and runtime
+- `app-misc/pi-coding-agent-bin` - prebuilt Pi coding agent CLI and runtime (version 1.11.0)
 - `app-misc/usb2lin06-HID-in-linux-for-LINAK-Desk-Control-Cable` - userspace tools for controlling a LINAK desk via a USB2LIN06 HID cable
 - `dev-python/agent-client-protocol` - Python implementation of Agent Client Protocol (ACP)
 - `dev-python/eval-type-backport` - backport of `typing._eval_type`
@@ -25,8 +25,9 @@ This overlay currently contains a small set of packages and Portage sets.
 - `dev-python/httpx-sse` - SSE client support for HTTPX
 - `dev-python/jsonpath-python` - JSONPath implementation for Python
 - `dev-python/markdownify` - HTML to Markdown converter
-- `dev-python/mcp` - Model Context Protocol SDK
-- `dev-python/mistralai` - Python client SDK for the Mistral AI API
+- `dev-python/mcp` - Model Context Protocol SDK (version 2.4.0)
+- `dev-python/mcp-types` - MCP type definitions (version 2.4.0)
+- `dev-python/mistralai` - Python client SDK for the Mistral AI API (version 3.14.0)
 - `dev-python/opentelemetry-exporter-otlp-proto-common` - OpenTelemetry OTLP protobuf encoding
 - `dev-python/opentelemetry-exporter-http-transport` - HTTP transport for OpenTelemetry OTLP exporters
 - `dev-python/opentelemetry-exporter-otlp-proto-http` - OpenTelemetry OTLP HTTP exporter
@@ -36,7 +37,7 @@ This overlay currently contains a small set of packages and Portage sets.
 - `dev-python/textual` - TUI framework
 - `dev-python/textual-speedups` - speedups for Textual
 - `dev-util/mistral-vibe` - minimal CLI coding agent by Mistral AI
-- `dev-util/opencode-bin` - prebuilt binary package for OpenCode
+- `dev-util/opencode-bin` - prebuilt binary package for OpenCode 2.6.7
 - `media-gfx/brother-scan4-bin` - Brother `brscan4` scanner driver (binary package)
 - `mpv-plugin/mpv-handler` - protocol handler for opening media URLs with `mpv`
 - `sys-cluster/kubesolo-bin` - prebuilt binary package for KubeSolo
