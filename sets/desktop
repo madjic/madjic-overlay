@@ -1,3 +1,5 @@
-x11-terms/alacritty
+gui-terms/alacritty
 media-video/pipewire
 media-video/wireplumber
+www-misc/profile-sync-daemon
+x11-misc/dmenu

@@ -1,6 +1,6 @@
-net-im/discord-bin
+net-im/discord
 net-im/telegram-desktop-bin
 net-im/signal-desktop-bin
-net-im/whatsapp-desktop-bin
+#net-im/whatsapp-desktop-bin (license acceptance required)
 net-im/zoom
 mail-client/thunderbird

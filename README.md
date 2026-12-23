@@ -59,7 +59,11 @@ This overlay currently contains a small set of packages and Portage sets.
 
 ### Sets
 
-Custom Portage sets are available under `sets/` (for example `base`, `desktop`, `desktop-sway`, `dev`, `multimedia`, `net`, and others).
+Custom Portage sets are available under `sets/`. Thematic sets include
+`base`, `desktop`, `desktop-sway`, `dev`, `qt`, `multimedia`, `streaming`,
+`virtualization`, `hardware`, `security`, `archiving`, `net`, and others.
+The legacy `temp` and `knecht` sets are compatibility aliases; use the
+thematic sets instead.
 
 ## Usage
 

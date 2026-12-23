@@ -2,6 +2,7 @@
 app-misc/jq
 app-misc/yq
 app-misc/grc
+app-text/multitail
 
 # browser
 www-client/lynx

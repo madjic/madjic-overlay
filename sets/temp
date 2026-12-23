@@ -1,11 +1,10 @@
-app-emulation/libvirt
-app-emulation/qemu
-sys-apps/radeontool
-app-misc/radeontop
-www-misc/profile-sync-daemon
-app-admin/bitwarden-desktop-bin
-dev-util/colorgcc
-app-arch/deb2targz
-app-text/multitail
-x11-misc/dmenu
-app-portage/pacvis
+# Compatibility alias for the former miscellaneous set.
+# Use the thematic sets instead.
+@madjic-virtualization
+@madjic-hardware
+@madjic-security
+@madjic-archiving
+@madjic-desktop
+@madjic-dev
+@madjic-commandline
+@madjic-portage-tools

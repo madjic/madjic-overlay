@@ -1,1 +1,7 @@
-dev-qt/designer
+@madjic-clang-toolchain
+sys-devel/distcc
+sys-devel/icecream
+dev-util/ccache
+#dev-util/sccache
+dev-util/colorgcc
+dev-vcs/git

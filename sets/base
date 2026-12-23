@@ -2,7 +2,7 @@
 app-admin/sudo
 
 # shell stuff
-app-eselect/eselect-sh
+#app-eselect/eselect-sh (no ebuild in the configured repositories)
 app-shells/bash-completion
 app-shells/gentoo-bashcomp
 
