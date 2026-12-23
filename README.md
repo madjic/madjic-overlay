@@ -27,7 +27,6 @@ This overlay currently contains a small set of packages and Portage sets.
 - `app-misc/kitty-browser` - terminal web browser using the Kitty graphics protocol (prebuilt binary)
 - `app-misc/usb2lin06-HID-in-linux-for-LINAK-Desk-Control-Cable` - userspace tools for controlling a LINAK desk via a USB2LIN06 HID cable
 - `dev-python/agent-client-protocol` - Python implementation of Agent Client Protocol (ACP)
-- `dev-python/brotli` - Python bindings for the Brotli compression library
 - `dev-python/eval-type-backport` - backport of `typing._eval_type`
 - `dev-python/giturlparse` - Git URL parsing module
 - `dev-python/httpx-sse` - SSE client support for HTTPX
