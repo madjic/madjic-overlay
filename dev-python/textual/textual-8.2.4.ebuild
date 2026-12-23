@@ -1,7 +1,7 @@
 # Copyright 2026 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
 
-# AI-assisted: OpenCode Iceman Free (opencode/iceman-free)
+# AI-assisted: Mistral 5 Nano (mistral/mistral-5-nano)
 # Helper for dev-util/mistral-vibe: provides the Textual TUI framework.
 
 EAPI=8
