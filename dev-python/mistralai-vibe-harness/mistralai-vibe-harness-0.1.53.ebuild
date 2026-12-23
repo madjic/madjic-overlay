@@ -398,6 +398,7 @@ inherit cargo distutils-r1 pypi
 DESCRIPTION="Mistral Vibe Harness runtime and bindings"
 HOMEPAGE="https://pypi.org/project/mistralai-vibe-harness/"
 SRC_URI+="
+	https://github.com/denoland/rusty_v8/releases/download/v150.3.0/librusty_v8_simdutf_release_x86_64-unknown-linux-gnu.a.gz
 	${CARGO_CRATE_URIS}
 "
 
@@ -422,4 +423,9 @@ QA_FLAGS_IGNORED="usr/lib/python.*/site-packages/mistralai/vibe/harness/core/_na
 
 src_unpack() {
 	cargo_src_unpack
+}
+
+src_compile() {
+	export RUSTY_V8_ARCHIVE="${DISTDIR}/librusty_v8_simdutf_release_x86_64-unknown-linux-gnu.a.gz"
+	distutils-r1_src_compile
 }
