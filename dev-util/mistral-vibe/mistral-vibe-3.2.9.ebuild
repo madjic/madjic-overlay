@@ -796,7 +796,6 @@ RDEPEND="
 	>=dev-python/googleapis-common-protos-1.74.0[${PYTHON_USEDEP}]
 	>=dev-python/h11-0.16.0[${PYTHON_USEDEP}]
 	>=dev-python/httpcore-1.0.9[${PYTHON_USEDEP}]
-	>=dev-python/httpcore2-2.16.0[${PYTHON_USEDEP}]
 	>=dev-python/httpx-0.28.1[${PYTHON_USEDEP}]
 	>=dev-python/httpx2-2.16.0[${PYTHON_USEDEP}]
 	>=dev-python/humanize-4.16.0[${PYTHON_USEDEP}]
