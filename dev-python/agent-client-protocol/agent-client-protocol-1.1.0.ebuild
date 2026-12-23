@@ -18,7 +18,4 @@ LICENSE="Apache-2.0"
 SLOT="0"
 KEYWORDS="~amd64"
 
-RDEPEND="
-	>=dev-python/pydantic-2.7[${PYTHON_USEDEP}]
-	>=dev-python/pydantic-core-2.18.1[${PYTHON_USEDEP}]
-"
+RDEPEND=">=dev-python/pydantic-2.7[${PYTHON_USEDEP}]"

@@ -27,6 +27,7 @@ This overlay currently contains a small set of packages and Portage sets.
 - `app-misc/kitty-browser` - terminal web browser using the Kitty graphics protocol (prebuilt binary)
 - `app-misc/usb2lin06-HID-in-linux-for-LINAK-Desk-Control-Cable` - userspace tools for controlling a LINAK desk via a USB2LIN06 HID cable
 - `dev-python/agent-client-protocol` - Python implementation of Agent Client Protocol (ACP)
+- `dev-python/brotli` - Python bindings for the Brotli compression library
 - `dev-python/eval-type-backport` - backport of `typing._eval_type`
 - `dev-python/giturlparse` - Git URL parsing module
 - `dev-python/httpx-sse` - SSE client support for HTTPX
@@ -34,15 +35,21 @@ This overlay currently contains a small set of packages and Portage sets.
 - `dev-python/markdownify` - HTML to Markdown converter
 - `dev-python/mcp` - Model Context Protocol SDK (version 2.4.0)
 - `dev-python/mcp-types` - MCP type definitions (version 2.4.0)
+- `dev-python/miniaudio` - Python bindings for the miniaudio library and its decoders
 - `dev-python/mistralai` - Python client SDK for the Mistral AI API (version 3.14.0)
+- `dev-python/mistralai-otel-observability` - OTLP-first Mistral AI observability SDK
+- `dev-python/mistralai-vibe-harness` - Mistral Vibe harness runtime and bindings
 - `dev-python/opentelemetry-exporter-otlp-proto-common` - OpenTelemetry OTLP protobuf encoding
 - `dev-python/opentelemetry-exporter-http-transport` - HTTP transport for OpenTelemetry OTLP exporters
 - `dev-python/opentelemetry-exporter-otlp-proto-http` - OpenTelemetry OTLP HTTP exporter
 - `dev-python/opentelemetry-proto` - OpenTelemetry protobuf definitions
+- `dev-python/pyjwt` - JSON Web Token implementation with optional cryptography support
 - `dev-python/sounddevice` - Python PortAudio bindings
 - `dev-python/sse-starlette` - SSE support for Starlette
 - `dev-python/textual` - TUI framework
 - `dev-python/textual-speedups` - speedups for Textual
+- `dev-python/typing-inspection` - runtime typing introspection tools
+- `dev-python/uuid-utils` - fast UUID implementation powered by Rust
 - `dev-util/mistral-vibe` - minimal CLI coding agent by Mistral AI (source and prebuilt binary releases)
 - `dev-util/opencode-bin` - prebuilt binary package for OpenCode 2.6.7
 - `media-gfx/brother-scan4-bin` - Brother `brscan4` scanner driver (binary package)
