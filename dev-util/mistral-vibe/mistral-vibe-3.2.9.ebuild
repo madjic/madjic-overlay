@@ -761,6 +761,7 @@ inherit cargo distutils-r1 pypi
 DESCRIPTION="Minimal CLI coding agent by Mistral AI"
 HOMEPAGE="https://github.com/mistralai/mistral-vibe https://pypi.org/project/mistral-vibe/"
 SRC_URI+="
+	https://github.com/denoland/rusty_v8/releases/download/v150.3.0/librusty_v8_simdutf_release_x86_64-unknown-linux-gnu.a.gz
 	${CARGO_CRATE_URIS}
 "
 
@@ -876,6 +877,7 @@ src_unpack() {
 }
 
 src_compile() {
+	export RUSTY_V8_ARCHIVE="${DISTDIR}/librusty_v8_simdutf_release_x86_64-unknown-linux-gnu.a.gz"
 	# jitterentropy must not be compiled with optimizations. The crate-specific
 	# override is copied to the target CFLAGS and takes precedence over CFLAGS.
 	export AWS_LC_SYS_CFLAGS="${CFLAGS} -O0"
