@@ -49,6 +49,7 @@ This overlay currently contains a small set of packages and Portage sets.
 - `dev-python/textual-speedups` - speedups for Textual
 - `dev-python/typing-inspection` - runtime typing introspection tools
 - `dev-python/uuid-utils` - fast UUID implementation powered by Rust
+- `dev-util/mistral-cli-bin` - official Mistral AI CLI for Mistral Studio (prebuilt binary, version 0.26.1)
 - `dev-util/mistral-vibe` - minimal CLI coding agent by Mistral AI (source and prebuilt binary releases)
 - `dev-util/opencode-bin` - prebuilt binary package for OpenCode 2.6.7
 - `media-gfx/brother-scan4-bin` - Brother `brscan4` scanner driver (binary package)
