@@ -14,7 +14,7 @@ HOMEPAGE="https://github.com/arafatamim/ferngeist-acp-gateway"
 SRC_URI="https://github.com/arafatamim/ferngeist-acp-gateway/archive/refs/tags/v${PV}.tar.gz -> ${P}.tar.gz"
 S="${WORKDIR}/ferngeist-acp-gateway-${PV}"
 
-LICENSE="AGPL-3.0"
+LICENSE="AGPL-3"
 SLOT="0"
 KEYWORDS="~amd64"
 RESTRICT="network-sandbox mirror"
