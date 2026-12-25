@@ -20,6 +20,7 @@ RESTRICT="network-sandbox mirror strip"
 # assets prepared by build/download-deps.sh. This ebuild builds the
 # "external_deps" variant, which uses host-provided container runtime/CNI.
 RDEPEND="
+	!sys-cluster/kubesolo-bin
 	app-containers/crun
 	net-firewall/iptables
 "

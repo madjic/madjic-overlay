@@ -19,6 +19,8 @@ SLOT="0"
 KEYWORDS="~amd64"
 RESTRICT="network-sandbox mirror"
 
+RDEPEND="!app-misc/ferngeist-gateway-bin"
+
 src_unpack() {
 	default
 	cd "${S}" || die

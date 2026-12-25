@@ -15,6 +15,8 @@ SLOT="0"
 KEYWORDS="~amd64"
 RESTRICT="mirror strip"
 
+RDEPEND="!app-misc/ferngeist-gateway"
+
 QA_PREBUILT="usr/bin/ferngeist-gateway"
 
 src_install() {

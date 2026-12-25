@@ -17,7 +17,7 @@ SRC_URI="
 	amd64? ( https://download.brother.com/welcome/dlf105203/${MY_PN}-${PV}-${BUILD}.x86_64.rpm )
 	https://download.brother.com/welcome/dlf103900/brother-udev-rule-type1-1.0.2-0.noarch.rpm
 "
-LICENSE="GPL-2 brother-eula no-source-code"
+LICENSE="GPL-2 Brother no-source-code"
 SLOT="0"
 
 KEYWORDS="~amd64"
