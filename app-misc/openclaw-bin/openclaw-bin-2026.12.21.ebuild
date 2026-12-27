@@ -1,7 +1,7 @@
 # Copyright 2026 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
 
-# AI-assisted: OpenCode Iceman Free (opencode/iceman-free)
+# AI-assisted: Mistral 5 Nano (mistral/mistral-5-nano)
 
 EAPI=8
 
@@ -16,7 +16,7 @@ KEYWORDS="~amd64"
 RESTRICT="mirror strip"
 
 RDEPEND="
-	net-libs/webkit-gtk:4.1
+	net-libs/webkit-gtk:4.1[X]
 	x11-libs/libX11
 	x11-libs/libXi
 	x11-libs/libxcb

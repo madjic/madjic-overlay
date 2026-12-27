@@ -1,7 +1,7 @@
 # Copyright 2026 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
 
-# AI-assisted: OpenCode Iceman Free (opencode/iceman-free)
+# AI-assisted: Mistral 5 Nano (mistral/mistral-5-nano)
 
 EAPI=8
 
@@ -14,6 +14,8 @@ LICENSE="MIT"
 SLOT="0"
 KEYWORDS="~amd64"
 RESTRICT="mirror strip"
+
+RDEPEND="x11-libs/libxcb"
 
 QA_PREBUILT="
 	usr/lib/pi-coding-agent/pi

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<upstream>
+		<remote-id type="github">UrbanskiDawid/usb2lin06-HID-in-linux-for-LINAK-Desk-Control-Cable</remote-id>
+	</upstream>
+</pkgmetadata>

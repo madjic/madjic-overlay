@@ -21,6 +21,7 @@ KEYWORDS="~amd64 ~arm ~arm64 ~riscv"
 RESTRICT="mirror strip"
 
 RDEPEND="
+	!sys-cluster/kubesolo
 	app-containers/crun
 	net-firewall/iptables
 "
