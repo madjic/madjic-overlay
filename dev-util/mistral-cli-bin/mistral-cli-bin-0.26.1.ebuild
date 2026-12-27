@@ -19,6 +19,8 @@ SLOT="0"
 KEYWORDS="-* ~amd64 ~arm64"
 RESTRICT="mirror strip"
 
+RDEPEND="sys-libs/glibc"
+
 QA_PREBUILT="usr/bin/mistral"
 
 src_unpack() {
