@@ -1,7 +1,7 @@
 # Copyright 2026 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
 
-# AI-assisted: Mistral 5 Nano (mistral/mistral-5-nano)
+# AI-assisted: Mistral Vibe (mistral/vibe)
 
 EAPI=8
 
@@ -15,12 +15,10 @@ SLOT="0"
 KEYWORDS="~amd64"
 RESTRICT="mirror strip"
 
+# WebKitGTK, GTK and most X libraries are bundled in the AppImage.
 RDEPEND="
-	net-libs/webkit-gtk:4.1[X]
 	x11-libs/libX11
-	x11-libs/libXi
 	x11-libs/libxcb
-	x11-libs/libxkbcommon
 "
 
 QA_PREBUILT="opt/openclaw/OpenClaw.AppImage"
