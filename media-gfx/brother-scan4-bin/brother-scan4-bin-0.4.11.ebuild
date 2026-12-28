@@ -3,6 +3,7 @@
 
 # based on ebuilds from funtoo and flow overlay
 # AI-assisted: OpenCode Iceman Free (opencode/iceman-free)
+# AI-assisted: mistral-5-0-flash
 
 EAPI=8
 
@@ -15,12 +16,13 @@ DESCRIPTION="Brother scanner tool version 4"
 HOMEPAGE="http://support.brother.com/g/s/id/linux/en/index.html"
 SRC_URI="
 	amd64? ( https://download.brother.com/welcome/dlf105203/${MY_PN}-${PV}-${BUILD}.x86_64.rpm )
+	x86? ( https://download.brother.com/welcome/dlf105202/${MY_PN}-${PV}-${BUILD}.i386.rpm )
 	https://download.brother.com/welcome/dlf103900/brother-udev-rule-type1-1.0.2-0.noarch.rpm
 "
 LICENSE="GPL-2 Brother no-source-code"
 SLOT="0"
 
-KEYWORDS="~amd64"
+KEYWORDS="-* ~amd64 ~x86"
 RESTRICT="mirror strip"
 IUSE="usb avahi"
 
@@ -81,6 +83,8 @@ src_install() {
 }
 
 pkg_postinst() {
+	udev_reload
+
 	if ! has_version sys-auth/consolekit[acl] && \
 		! has_version sys-auth/elogind[acl] && \
 		! has_version sys-apps/systemd[acl]
@@ -91,4 +95,8 @@ pkg_postinst() {
 	elog "To add a network scanner to sane, run:"
 	elog "brsaneconfig4 -a name=(name your device) model=(model name) ip=xx.xx.xx.xx"
 	elog "or simply run brsaneconfig4 for more options"
+}
+
+pkg_postrm() {
+	udev_reload
 }
