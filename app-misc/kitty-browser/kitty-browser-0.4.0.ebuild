@@ -1,9 +1,11 @@
 # Copyright 2026 Gentoo Authors
 # Distributed under the terms of the GNU General Public License v2
 
-# AI-assisted: OpenCode Iceman Free (opencode/iceman-free)
+# AI-assisted: Mistral Vibe (mistral/vibe)
 
 EAPI=8
+
+inherit optfeature
 
 DESCRIPTION="Real web browser in your terminal using the Kitty graphics protocol"
 HOMEPAGE="https://github.com/graiz/KittyBrowser"
@@ -15,13 +17,6 @@ SLOT="0"
 KEYWORDS="~amd64"
 RESTRICT="mirror strip"
 
-RDEPEND="|| (
-	www-client/chromium
-	www-client/google-chrome
-	www-client/google-chrome-beta
-	www-client/google-chrome-unstable
-)"
-
 QA_PREBUILT="usr/bin/kb"
 
 src_install() {
@@ -32,6 +27,8 @@ src_install() {
 }
 
 pkg_postinst() {
-	elog "KittyBrowser requires Chrome/Chromium and a terminal with Kitty graphics support."
+	optfeature "Chrome or Edge browser" "www-client/google-chrome www-client/microsoft-edge"
+	elog "KittyBrowser requires Chrome, Chromium, Edge or Brave and a terminal with Kitty graphics support."
+	elog "Set KB_CHROME=/path/to/browser if your browser is not detected automatically."
 	elog "Run 'kb doctor' to check your setup."
 }
