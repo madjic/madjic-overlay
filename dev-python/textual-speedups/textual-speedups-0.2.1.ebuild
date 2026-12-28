@@ -2,10 +2,12 @@
 # Distributed under the terms of the GNU General Public License v2
 
 # AI-assisted: OpenCode Iceman Free (opencode/iceman-free)
+# AI-assisted: mistral-5-0-flash
 # Helper for dev-util/mistral-vibe: provides optional Rust speedups for Textual.
 
 EAPI=8
 
+DISTUTILS_EXT=1
 DISTUTILS_USE_PEP517=maturin
 PYTHON_COMPAT=( python3_{11..14} )
 RUST_MIN_VER="1.75"
@@ -41,11 +43,14 @@ SRC_URI="
 "
 S="${WORKDIR}/textual_speedups-${PV}"
 
-LICENSE="MIT"
+LICENSE="MIT Apache-2.0-with-LLVM-exceptions Unicode-3.0"
 SLOT="0"
 KEYWORDS="~amd64"
 
-BDEPEND="dev-util/maturin"
+BDEPEND="
+	>=dev-util/maturin-1.8
+	<dev-util/maturin-2.0
+"
 
 QA_FLAGS_IGNORED="usr/lib/python.*/site-packages/textual_speedups/.*"
 

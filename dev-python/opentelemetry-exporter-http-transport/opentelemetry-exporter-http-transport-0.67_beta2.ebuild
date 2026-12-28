@@ -2,6 +2,7 @@
 # Distributed under the terms of the GNU General Public License v2
 
 # AI-assisted: OpenCode Iceman Free (opencode/iceman-free)
+# AI-assisted: mistral-5-0-flash
 # Helper for dev-util/mistral-vibe: provides the HTTP transport required by the OpenTelemetry OTLP exporter.
 
 EAPI=8
@@ -25,5 +26,7 @@ KEYWORDS="~amd64"
 
 RDEPEND="
 	>=dev-python/opentelemetry-api-1.15[${PYTHON_USEDEP}]
-	dev-python/requests[${PYTHON_USEDEP}]
+	<dev-python/opentelemetry-api-2[${PYTHON_USEDEP}]
+	>=dev-python/requests-2.25[${PYTHON_USEDEP}]
+	<dev-python/requests-3[${PYTHON_USEDEP}]
 "

@@ -2,6 +2,7 @@
 # Distributed under the terms of the GNU General Public License v2
 
 # AI-assisted: Mistral 5 Nano (mistral/mistral-5-nano)
+# AI-assisted: mistral-5-0-flash
 # Helper for dev-util/mistral-vibe: provides the Textual TUI framework.
 
 EAPI=8
@@ -23,6 +24,9 @@ RDEPEND="
 	dev-python/mdit-py-plugins[${PYTHON_USEDEP}]
 	>=dev-python/rich-14.2.0[${PYTHON_USEDEP}]
 	>=dev-python/typing-extensions-4.4.0[${PYTHON_USEDEP}]
+	<dev-python/typing-extensions-5[${PYTHON_USEDEP}]
 	>=dev-python/platformdirs-3.6.0[${PYTHON_USEDEP}]
+	<dev-python/platformdirs-5[${PYTHON_USEDEP}]
 	>=dev-python/pygments-2.19.2[${PYTHON_USEDEP}]
+	<dev-python/pygments-3[${PYTHON_USEDEP}]
 "

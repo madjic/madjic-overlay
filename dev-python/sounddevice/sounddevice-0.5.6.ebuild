@@ -2,6 +2,7 @@
 # Distributed under the terms of the GNU General Public License v2
 
 # AI-assisted: OpenCode Iceman Free (opencode/iceman-free)
+# AI-assisted: mistral-5-0-flash
 # Helper for dev-util/mistral-vibe: provides PortAudio bindings for audio support.
 
 EAPI=8
@@ -22,3 +23,5 @@ RDEPEND="
 	dev-python/cffi[${PYTHON_USEDEP}]
 	media-libs/portaudio
 "
+
+BDEPEND="dev-python/cffi[${PYTHON_USEDEP}]"
