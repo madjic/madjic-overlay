@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
 <pkgmetadata>
+	<use>
+		<flag name="browser">Install a supported browser as a runtime dependency</flag>
+	</use>
 	<upstream>
 		<remote-id type="github">graiz/KittyBrowser</remote-id>
 	</upstream>

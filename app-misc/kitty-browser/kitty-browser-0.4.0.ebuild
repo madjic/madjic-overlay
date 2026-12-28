@@ -17,6 +17,15 @@ SLOT="0"
 KEYWORDS="~amd64"
 RESTRICT="mirror strip"
 
+IUSE="browser"
+
+RDEPEND="browser? ( || (
+	www-client/google-chrome
+	www-client/google-chrome-beta
+	www-client/google-chrome-unstable
+	www-client/microsoft-edge
+) )"
+
 QA_PREBUILT="usr/bin/kb"
 
 src_install() {
