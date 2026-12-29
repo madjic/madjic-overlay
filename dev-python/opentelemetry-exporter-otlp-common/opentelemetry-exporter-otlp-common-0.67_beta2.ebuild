@@ -2,6 +2,7 @@
 # Distributed under the terms of the GNU General Public License v2
 
 # AI-assisted: OpenCode Iceman Free (opencode/iceman-free)
+# AI-assisted: Mistral Vibe (mistral/vibe)
 # Helper for dev-util/mistral-vibe: provides shared OTLP exporter utilities.
 
 EAPI=8
@@ -24,5 +25,6 @@ SLOT="0"
 KEYWORDS="~amd64"
 
 RDEPEND="
-	~dev-python/opentelemetry-sdk-1.46.2[${PYTHON_USEDEP}]
+	>=dev-python/opentelemetry-sdk-1.46.2[${PYTHON_USEDEP}]
+	<dev-python/opentelemetry-sdk-1.47[${PYTHON_USEDEP}]
 "

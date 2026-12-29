@@ -2,6 +2,7 @@
 # Distributed under the terms of the GNU General Public License v2
 
 # AI-assisted: OpenCode Iceman Free (opencode/iceman-free)
+# AI-assisted: Mistral Vibe (mistral/vibe)
 # Helper for dev-util/mistral-vibe: provides the typing eval backport required by mistralai.
 
 EAPI=8
@@ -21,3 +22,6 @@ KEYWORDS="~amd64"
 BDEPEND="
 	dev-python/setuptools-scm[${PYTHON_USEDEP}]
 "
+
+EPYTEST_PLUGINS=()
+distutils_enable_tests pytest

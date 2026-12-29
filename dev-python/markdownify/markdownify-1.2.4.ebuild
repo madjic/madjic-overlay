@@ -2,6 +2,7 @@
 # Distributed under the terms of the GNU General Public License v2
 
 # AI-assisted: OpenCode Iceman Free (opencode/iceman-free)
+# AI-assisted: Mistral Vibe (mistral/vibe)
 # Helper for dev-util/mistral-vibe: converts HTML to Markdown.
 
 EAPI=8
@@ -19,6 +20,6 @@ SLOT="0"
 KEYWORDS="~amd64"
 
 RDEPEND="
-	dev-python/beautifulsoup4[${PYTHON_USEDEP}]
-	dev-python/six[${PYTHON_USEDEP}]
+	>=dev-python/beautifulsoup4-4.9[${PYTHON_USEDEP}]
+	<dev-python/beautifulsoup4-5[${PYTHON_USEDEP}]
 "
