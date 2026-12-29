@@ -1,0 +1,2 @@
+command_args="server --write-kubeconfig-mode=600"
+command_user="root:root"
