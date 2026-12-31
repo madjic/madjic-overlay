@@ -37,7 +37,7 @@ this overlay.
   short comment near the top of the ebuild noting the model, for example:
 
 ```sh
-# AI-assisted: OpenCode Iceman Free (opencode/iceman-free)
+# AI-assisted: <model> (<agent>)
 ```
 
 ## Commits
@@ -58,7 +58,7 @@ this overlay.
   message body or trailer, for example:
 
 ```text
-Assisted-by: OpenCode Iceman Free (opencode/iceman-free)
+Assisted-by: <model> (<agent>)
 ```
 
 - Only include files related to the requested task.

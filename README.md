@@ -87,7 +87,7 @@ emaint sync -r madjic
 
 ## Ebuild review skill
 
-The project skill `.opencode/skills/ebuild-review/SKILL.md` reviews, tests, and
+The project skill `.agents/skills/ebuild-review/SKILL.md` reviews, tests, and
 trial-installs ebuilds in a disposable Gentoo stage3 Podman container without
 changing the host Portage installation. Start with its dry-run helper command;
 actual container execution requires `--yes` and explicit approval for image

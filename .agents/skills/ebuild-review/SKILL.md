@@ -98,15 +98,15 @@ Run from the repository root:
 
 ```sh
 # Inspect the planned command without executing it
-.opencode/skills/ebuild-review/scripts/ebuild-container.sh \
+.agents/skills/ebuild-review/scripts/ebuild-container.sh \
   --dry-run dev-python/mcp/mcp-2.4.0.ebuild test
 
 # Review/build phases after explicit approval
-.opencode/skills/ebuild-review/scripts/ebuild-container.sh \
+.agents/skills/ebuild-review/scripts/ebuild-container.sh \
   --yes dev-python/mcp/mcp-2.4.0.ebuild test
 
 # Trial-install a package and its dependencies after explicit approval
-.opencode/skills/ebuild-review/scripts/ebuild-container.sh \
+.agents/skills/ebuild-review/scripts/ebuild-container.sh \
   --yes --emerge dev-python/mcp
 ```
 
