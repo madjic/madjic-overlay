@@ -45,7 +45,6 @@ S="${WORKDIR}"
 
 src_unpack() {
 	rpm_unpack ${A}
-	eapply "${PATCHES[@]}"
 }
 
 src_install() {
