@@ -49,6 +49,9 @@ this overlay.
   list the other packages in the commit message or merge request.
 - Push the branch to `gitea` and create a merge request from that branch to
   `master` after pushing.
+- Include `Closes #<issue>`, `Fixes #<issue>`, or `Resolves #<issue>` in the
+  merge request description for each resolved ticket so Gitea closes it
+  automatically; `Refs #<issue>` does not close tickets.
 - Use clear commit messages.
 - When a commit was created with AI assistance, include the model in the commit
   message body or trailer, for example:
