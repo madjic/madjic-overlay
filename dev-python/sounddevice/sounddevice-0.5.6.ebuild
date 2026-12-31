@@ -24,4 +24,7 @@ RDEPEND="
 	media-libs/portaudio
 "
 
-BDEPEND="dev-python/cffi[${PYTHON_USEDEP}]"
+BDEPEND="
+	dev-python/cffi[${PYTHON_USEDEP}]
+	dev-python/setuptools-scm[${PYTHON_USEDEP}]
+"
