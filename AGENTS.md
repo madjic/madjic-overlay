@@ -16,6 +16,11 @@ this overlay.
   structure change.
 - Do not describe GitHub as the primary repository; it is only a mirror.
 
+## Gitea issues
+- Use Gitea's time tracking for issues you work on and record the time spent.
+- Treat ticket dependencies as binding: resolve blocking dependencies before
+  starting dependent work, and implement dependent tickets in the required order.
+
 ## Ebuilds
 
 - Follow existing Gentoo/eclass conventions used in this repository.
