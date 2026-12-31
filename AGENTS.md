@@ -17,6 +17,10 @@ this overlay.
 - Do not describe GitHub as the primary repository; it is only a mirror.
 
 ## Gitea issues
+- Create a Gitea ticket for every activity, including documentation and
+  repository maintenance tasks.
+- Extend the ticket labels if needed to cover activity types not represented by
+  the existing labels.
 - Use Gitea's time tracking for issues you work on and record the time spent.
 - Treat ticket dependencies as binding: resolve blocking dependencies before
   starting dependent work, and implement dependent tickets in the required order.
@@ -25,6 +29,9 @@ this overlay.
 
 - Follow existing Gentoo/eclass conventions used in this repository.
 - Keep changes minimal and consistent with the surrounding ebuilds.
+- Before creating a new ebuild, check other branches for an existing ebuild of
+  the same package. If one exists, assess whether it makes sense to build on it
+  and record the findings in the Gitea ticket.
 - When an ebuild is created or substantially modified with AI assistance, add a
   short comment near the top of the ebuild noting the model, for example:
 
