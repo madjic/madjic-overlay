@@ -407,6 +407,7 @@ RDEPEND="
 	>=dev-python/mcp-2.3.0[${PYTHON_USEDEP}]
 	>=dev-python/mistralai-2.6.0[${PYTHON_USEDEP}]
 	>=dev-python/pydantic-2.12.4[${PYTHON_USEDEP}]
+	>=dev-python/pydantic-2.14.0[python_targets_python3_15?]
 	>=dev-python/pyyaml-6.0[${PYTHON_USEDEP}]
 	>=dev-python/structlog-24.0[${PYTHON_USEDEP}]
 	>=dev-python/tenacity-9.1.4[${PYTHON_USEDEP}]
