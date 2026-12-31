@@ -15,14 +15,13 @@ HOMEPAGE="https://github.com/fossasia/led-name-badge-ls32"
 COMMIT="ce2ff5c370d4a9d8b1b6a8c0060eea2029484f2d"
 SRC_URI="https://github.com/fossasia/led-name-badge-ls32/archive/${COMMIT}.tar.gz -> ${P}.tar.gz"
 
-LICENSE="GPL-2.0"
+LICENSE="GPL-2"
 SLOT="0"
 KEYWORDS="~amd64"
 
 RDEPEND="
-	${PYTHON_DEPS}
-	dev-python/pyusb[${PYTHON_USEDEP}]
-	dev-python/pillow[${PYTHON_USEDEP}]
+	dev-python/pyusb[${PYTHON_SINGLE_USEDEP}]
+	dev-python/pillow[${PYTHON_SINGLE_USEDEP}]
 "
 
 S="${WORKDIR}/led-name-badge-ls32-${COMMIT}"
