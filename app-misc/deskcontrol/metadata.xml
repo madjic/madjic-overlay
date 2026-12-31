@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="project">
+		<email>proxy-maint@gentoo.org</email>
+		<name>Proxy Maintainers</name>
+	</maintainer>
+	<longdescription>
+	deskcontrol controls LINAK DeskLine CBD control box standing desks.
+	The modular interfaces and output backends are exposed as USE flags:
+	httpd (REST control interface, Cargo feature "rest"), wayland (Wayland
+	GUI, Cargo feature "wayland-gui"), mqtt, rabbitmq, websocket, syslog
+	(each mapping 1:1 to the Cargo feature of the same name) and usb (real
+	USB2LIN06 HID transport backend, Cargo feature "usb2lin06").
+	The "bluetooth" USE flag is reserved for possible future use.
+	</longdescription>
+	<upstream>
+		<remote-id type="gitea">madjic/deskcontrol</remote-id>
+	</upstream>
+</pkgmetadata>
