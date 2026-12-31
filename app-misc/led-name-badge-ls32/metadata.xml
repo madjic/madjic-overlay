@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<maintainer type="person">
+		<email>2+madjic@noreply.git.dilg.dev</email>
+		<name>madjic</name>
+	</maintainer>
+	<longdescription>
+		Upload tool for LED name badges with USB-HID interface.
+		Supports 44x11 and 48x12 LED badge configurations.
+	</longdescription>
+	<upstream>
+		<remote-id type="github">fossasia/led-name-badge-ls32</remote-id>
+	</upstream>
+</pkgmetadata>
