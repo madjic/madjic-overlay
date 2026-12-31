@@ -7,7 +7,7 @@ EAPI=8
 
 PYTHON_COMPAT=( python3_{11..14} )
 
-inherit python-single-r1
+inherit python-single-r1 udev
 
 DESCRIPTION="Upload tool for LED name badges with USB-HID interface"
 HOMEPAGE="https://github.com/fossasia/led-name-badge-ls32"
@@ -19,32 +19,41 @@ LICENSE="GPL-2"
 SLOT="0"
 KEYWORDS="~amd64"
 
+REQUIRED_USE="${PYTHON_REQUIRED_USE}"
+
 RDEPEND="
-	dev-python/pyusb[${PYTHON_SINGLE_USEDEP}]
-	dev-python/pillow[${PYTHON_SINGLE_USEDEP}]
+	${PYTHON_DEPS}
+	$(python_gen_cond_dep '
+		dev-python/pyusb[${PYTHON_USEDEP}]
+		dev-python/pillow[${PYTHON_USEDEP}]
+	')
 "
 
 S="${WORKDIR}/led-name-badge-ls32-${COMMIT}"
 
 src_install() {
 	# Install the main Python module
-	python_moduleinto /usr/$(get_libdir)/python${EPYTHON}/site-packages
-	python_moduleos -r lednamebadge.py
+	python_domodule lednamebadge.py
 
 	# Install the command-line scripts
-	python_foreach_impl python_doscript badge led-badge-11x44.py led-badge-12x48.py
+	python_doscript badge led-badge-11x44.py led-badge-12x48.py
 
 	# Install udev rules
-	insinto /lib/udev/rules.d
-	doins 99-led-badge-44x11.rules
+	udev_dorules 99-led-badge-44x11.rules
 
 	# Install documentation
 	einstalldocs
 }
 
 pkg_postinst() {
+	udev_reload
+
 	elog "To allow USB access without root, ensure the udev rules are loaded:"
 	elog "  sudo udevadm control --reload-rules && sudo udevadm trigger"
 	elog ""
 	elog "Usage: badge 'Hello World' or badge image.png"
+}
+
+pkg_postrm() {
+	udev_reload
 }
