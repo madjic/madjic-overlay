@@ -21,7 +21,8 @@ this overlay.
   repository maintenance tasks.
 - Extend the ticket labels if needed to cover activity types not represented by
   the existing labels.
-- Use Gitea's time tracking for issues you work on and record the time spent.
+- Start and stop Gitea's issue stopwatch to track and record the time spent
+  on each issue.
 - Treat ticket dependencies as binding: resolve blocking dependencies before
   starting dependent work, and implement dependent tickets in the required order.
 
