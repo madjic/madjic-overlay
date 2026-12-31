@@ -38,7 +38,8 @@ src_install() {
 	# Install the command-line scripts
 	python_doscript badge led-badge-11x44.py led-badge-12x48.py
 
-	# Install udev rules
+	# Install udev rules for both 11x44 and 12x48 badges.
+	# Both variants use USB IDs 0416:5020.
 	udev_dorules 99-led-badge-44x11.rules
 
 	# Install documentation
@@ -48,10 +49,8 @@ src_install() {
 pkg_postinst() {
 	udev_reload
 
-	elog "To allow USB access without root, ensure the udev rules are loaded:"
-	elog "  sudo udevadm control --reload-rules && sudo udevadm trigger"
-	elog ""
 	elog "Usage: badge 'Hello World' or badge image.png"
+	elog "Replug the badge if it is already connected."
 }
 
 pkg_postrm() {
