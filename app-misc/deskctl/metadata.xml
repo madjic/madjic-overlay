@@ -6,7 +6,7 @@
 		<name>Proxy Maintainers</name>
 	</maintainer>
 	<longdescription>
-	deskcontrol controls LINAK DeskLine CBD control box standing desks.
+	deskctl controls LINAK DeskLine CBD control box standing desks.
 	The modular interfaces and output backends are exposed as USE flags:
 	httpd (REST control interface, Cargo feature "rest"), wayland (Wayland
 	GUI, Cargo feature "wayland-gui"), mqtt, rabbitmq, websocket, syslog
@@ -15,6 +15,6 @@
 	The "bluetooth" USE flag is reserved for possible future use.
 	</longdescription>
 	<upstream>
-		<remote-id type="gitea">madjic/deskcontrol</remote-id>
+		<remote-id type="gitea">madjic/deskctl</remote-id>
 	</upstream>
 </pkgmetadata>

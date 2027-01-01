@@ -15,7 +15,7 @@ This overlay currently contains a small set of packages and Portage sets.
 
 ### Packages
 
-- `app-misc/deskcontrol` - software to control LINAK DeskLine CBD control box standing desks (source build)
+- `app-misc/deskctl` - software to control LINAK DeskLine CBD control box standing desks (source build)
 - `app-misc/ferngeist-gateway` - self-hosted ACP gateway backend (source build)
 - `app-misc/ferngeist-gateway-bin` - prebuilt Ferngeist Gateway backend
 - `app-misc/filesystem-mcp` - MCP server for filesystem access (prebuilt binary)
